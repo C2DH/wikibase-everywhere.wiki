@@ -9,6 +9,7 @@ To host the WBS on you local machine
 </code>
 
 
+
 Next, make a copy of the [configuration template](https://github.com/wmde/wikibase-release-pipeline/blob/main/deploy/template.env) in the wikibase-release-pipeline/deploy directory.
 
 <code> cp template.env .env </code>
