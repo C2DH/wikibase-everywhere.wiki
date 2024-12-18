@@ -16,6 +16,9 @@ Next, make a copy of the [configuration template](https://github.com/wmde/wikiba
 Before proceeding to the next step, there's an additional requirement: you need to add the following code snippet to each service in the docker-compose.yml file:
 
 <code> platform: linux/amd64 </code>
+see the example below
+![image](https://github.com/user-attachments/assets/f4192e2a-1eba-4987-973b-9bba994d4dc8)
+ 
 
 Afterwards, you start the composer file within the <code> wikibase-release-pipeline/deploy </code> using cmd:
 
