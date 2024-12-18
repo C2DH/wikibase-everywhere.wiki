@@ -17,8 +17,8 @@ To disable HTTPS routing, you need to uncomment the following code snippets in t
       - "--providers.docker.exposedbydefault=false"
       - "--entryPoints.web.address=:80"
  </code>
-![image](https://github.com/user-attachments/assets/7cd7d1e6-4763-4927-80da-1696e2ae72d6)
 
 
+![image](https://github.com/user-attachments/assets/fee92a9c-cff0-4256-a6b1-cba8bd612620)
 
 
